@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1013523696262",
+    "project_id": "crudopretion-59d1f",
+    "storage_bucket": "crudopretion-59d1f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013523696262:android:4dc09da66e662b42589f07",
+        "android_client_info": {
+          "package_name": "com.example.attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn6_11RrqaWk3YQwwjjtAdWm4UrdwXJiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
